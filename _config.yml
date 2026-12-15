@@ -123,6 +123,17 @@ include:
   - _pages
   - files
 exclude:
+  - bun.lock
+  - bun.lockb
+  - package-lock.json
+  - yarn.lock
+  - pnpm-lock.yaml
+  - CNAME
+  - CONTRIBUTING.md
+  - CHANGELOG.md
+  - markdown_generator
+  - talkmap.py
+  - talkmap.ipynb
   - wrangler.jsonc
   - Gemfile.lock
   - "*.sublime-project"
